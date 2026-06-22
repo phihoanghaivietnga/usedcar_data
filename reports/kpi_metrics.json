@@ -1,0 +1,3678 @@
+{
+  "generated_at": "2026-06-22T08:12:47.782955Z",
+  "total_records_used": 311768,
+  "kpis": {
+    "market_overview": {
+      "total_cars": 311768,
+      "avg_price": 6239.37,
+      "median_price": 3500.0,
+      "avg_km": 125536.36
+    },
+    "depreciation_curve": [
+      {
+        "year": 1950,
+        "avg_price": 15668.75
+      },
+      {
+        "year": 1951,
+        "avg_price": 28931.92
+      },
+      {
+        "year": 1952,
+        "avg_price": 11325.0
+      },
+      {
+        "year": 1953,
+        "avg_price": 23834.0
+      },
+      {
+        "year": 1954,
+        "avg_price": 32088.78
+      },
+      {
+        "year": 1955,
+        "avg_price": 44526.92
+      },
+      {
+        "year": 1956,
+        "avg_price": 24696.41
+      },
+      {
+        "year": 1957,
+        "avg_price": 31143.78
+      },
+      {
+        "year": 1958,
+        "avg_price": 16897.11
+      },
+      {
+        "year": 1959,
+        "avg_price": 25313.89
+      },
+      {
+        "year": 1960,
+        "avg_price": 14424.72
+      },
+      {
+        "year": 1961,
+        "avg_price": 19171.0
+      },
+      {
+        "year": 1962,
+        "avg_price": 17422.09
+      },
+      {
+        "year": 1963,
+        "avg_price": 24620.84
+      },
+      {
+        "year": 1964,
+        "avg_price": 20448.02
+      },
+      {
+        "year": 1965,
+        "avg_price": 21766.48
+      },
+      {
+        "year": 1966,
+        "avg_price": 20081.77
+      },
+      {
+        "year": 1967,
+        "avg_price": 23556.8
+      },
+      {
+        "year": 1968,
+        "avg_price": 18373.74
+      },
+      {
+        "year": 1969,
+        "avg_price": 18021.72
+      },
+      {
+        "year": 1970,
+        "avg_price": 14724.38
+      },
+      {
+        "year": 1971,
+        "avg_price": 14859.18
+      },
+      {
+        "year": 1972,
+        "avg_price": 14589.5
+      },
+      {
+        "year": 1973,
+        "avg_price": 14903.44
+      },
+      {
+        "year": 1974,
+        "avg_price": 13461.54
+      },
+      {
+        "year": 1975,
+        "avg_price": 11037.83
+      },
+      {
+        "year": 1976,
+        "avg_price": 10104.11
+      },
+      {
+        "year": 1977,
+        "avg_price": 9971.59
+      },
+      {
+        "year": 1978,
+        "avg_price": 9402.76
+      },
+      {
+        "year": 1979,
+        "avg_price": 9425.87
+      },
+      {
+        "year": 1980,
+        "avg_price": 8217.17
+      },
+      {
+        "year": 1981,
+        "avg_price": 8790.27
+      },
+      {
+        "year": 1982,
+        "avg_price": 7813.98
+      },
+      {
+        "year": 1983,
+        "avg_price": 7915.66
+      },
+      {
+        "year": 1984,
+        "avg_price": 7558.89
+      },
+      {
+        "year": 1985,
+        "avg_price": 6508.15
+      },
+      {
+        "year": 1986,
+        "avg_price": 7289.42
+      },
+      {
+        "year": 1987,
+        "avg_price": 5805.64
+      },
+      {
+        "year": 1988,
+        "avg_price": 4551.78
+      },
+      {
+        "year": 1989,
+        "avg_price": 4323.73
+      },
+      {
+        "year": 1990,
+        "avg_price": 3375.91
+      },
+      {
+        "year": 1991,
+        "avg_price": 3168.47
+      },
+      {
+        "year": 1992,
+        "avg_price": 2963.37
+      },
+      {
+        "year": 1993,
+        "avg_price": 2344.87
+      },
+      {
+        "year": 1994,
+        "avg_price": 2028.12
+      },
+      {
+        "year": 1995,
+        "avg_price": 1699.5
+      },
+      {
+        "year": 1996,
+        "avg_price": 1583.31
+      },
+      {
+        "year": 1997,
+        "avg_price": 1541.97
+      },
+      {
+        "year": 1998,
+        "avg_price": 1724.66
+      },
+      {
+        "year": 1999,
+        "avg_price": 1794.9
+      },
+      {
+        "year": 2000,
+        "avg_price": 2100.22
+      },
+      {
+        "year": 2001,
+        "avg_price": 2622.28
+      },
+      {
+        "year": 2002,
+        "avg_price": 3123.17
+      },
+      {
+        "year": 2003,
+        "avg_price": 3699.53
+      },
+      {
+        "year": 2004,
+        "avg_price": 4671.62
+      },
+      {
+        "year": 2005,
+        "avg_price": 5467.96
+      },
+      {
+        "year": 2006,
+        "avg_price": 6838.85
+      },
+      {
+        "year": 2007,
+        "avg_price": 8111.74
+      },
+      {
+        "year": 2008,
+        "avg_price": 9564.56
+      },
+      {
+        "year": 2009,
+        "avg_price": 10175.98
+      },
+      {
+        "year": 2010,
+        "avg_price": 12748.58
+      },
+      {
+        "year": 2011,
+        "avg_price": 14663.44
+      },
+      {
+        "year": 2012,
+        "avg_price": 16347.07
+      },
+      {
+        "year": 2013,
+        "avg_price": 18759.76
+      },
+      {
+        "year": 2014,
+        "avg_price": 21997.15
+      },
+      {
+        "year": 2015,
+        "avg_price": 26248.26
+      },
+      {
+        "year": 2016,
+        "avg_price": 3798.24
+      }
+    ],
+    "brand_share": [
+      {
+        "brand": "volkswagen",
+        "count": 66550,
+        "pct": 21.35
+      },
+      {
+        "brand": "bmw",
+        "count": 35500,
+        "pct": 11.39
+      },
+      {
+        "brand": "opel",
+        "count": 32676,
+        "pct": 10.48
+      },
+      {
+        "brand": "mercedes_benz",
+        "count": 30413,
+        "pct": 9.76
+      },
+      {
+        "brand": "audi",
+        "count": 28952,
+        "pct": 9.29
+      },
+      {
+        "brand": "ford",
+        "count": 21054,
+        "pct": 6.75
+      },
+      {
+        "brand": "renault",
+        "count": 13942,
+        "pct": 4.47
+      },
+      {
+        "brand": "peugeot",
+        "count": 9443,
+        "pct": 3.03
+      },
+      {
+        "brand": "fiat",
+        "count": 7576,
+        "pct": 2.43
+      },
+      {
+        "brand": "seat",
+        "count": 5958,
+        "pct": 1.91
+      },
+      {
+        "brand": "skoda",
+        "count": 5081,
+        "pct": 1.63
+      },
+      {
+        "brand": "mazda",
+        "count": 4797,
+        "pct": 1.54
+      },
+      {
+        "brand": "smart",
+        "count": 4480,
+        "pct": 1.44
+      },
+      {
+        "brand": "citroen",
+        "count": 4224,
+        "pct": 1.35
+      },
+      {
+        "brand": "nissan",
+        "count": 4136,
+        "pct": 1.33
+      },
+      {
+        "brand": "toyota",
+        "count": 4095,
+        "pct": 1.31
+      },
+      {
+        "brand": "hyundai",
+        "count": 3162,
+        "pct": 1.01
+      },
+      {
+        "brand": "mini",
+        "count": 3149,
+        "pct": 1.01
+      },
+      {
+        "brand": "volvo",
+        "count": 2937,
+        "pct": 0.94
+      },
+      {
+        "brand": "mitsubishi",
+        "count": 2534,
+        "pct": 0.81
+      }
+    ],
+    "top_models": [
+      {
+        "model": "golf",
+        "count": 25488
+      },
+      {
+        "model": "andere",
+        "count": 22044
+      },
+      {
+        "model": "3er",
+        "count": 18163
+      },
+      {
+        "model": "polo",
+        "count": 10708
+      },
+      {
+        "model": "corsa",
+        "count": 10123
+      },
+      {
+        "model": "a4",
+        "count": 9142
+      },
+      {
+        "model": "astra",
+        "count": 9091
+      },
+      {
+        "model": "passat",
+        "count": 8940
+      },
+      {
+        "model": "5er",
+        "count": 7769
+      },
+      {
+        "model": "c_klasse",
+        "count": 7766
+      },
+      {
+        "model": "e_klasse",
+        "count": 6678
+      },
+      {
+        "model": "a3",
+        "count": 5725
+      },
+      {
+        "model": "a6",
+        "count": 5426
+      },
+      {
+        "model": "focus",
+        "count": 5143
+      },
+      {
+        "model": "fiesta",
+        "count": 4806
+      },
+      {
+        "model": "transporter",
+        "count": 4787
+      },
+      {
+        "model": "2_reihe",
+        "count": 4359
+      },
+      {
+        "model": "fortwo",
+        "count": 3798
+      },
+      {
+        "model": "twingo",
+        "count": 3725
+      },
+      {
+        "model": "1er",
+        "count": 3614
+      }
+    ],
+    "gearbox_premium": {
+      "avg_price_manuell": 4924.62,
+      "avg_price_automatik": 10939.74,
+      "premium_pct": 122.14,
+      "by_year": [
+        {
+          "year": 1950,
+          "manuell": 17350.0,
+          "automatik": 3900.0
+        },
+        {
+          "year": 1951,
+          "manuell": 29494.9,
+          "automatik": 16666.0
+        },
+        {
+          "year": 1952,
+          "manuell": 7850.0,
+          "automatik": 14800.0
+        },
+        {
+          "year": 1953,
+          "manuell": 25482.22,
+          "automatik": 0.0
+        },
+        {
+          "year": 1954,
+          "manuell": 23133.17,
+          "automatik": 28500.0
+        },
+        {
+          "year": 1955,
+          "manuell": 47831.82,
+          "automatik": 26350.0
+        },
+        {
+          "year": 1956,
+          "manuell": 26724.21,
+          "automatik": 15233.33
+        },
+        {
+          "year": 1957,
+          "manuell": 25017.09,
+          "automatik": 25680.0
+        },
+        {
+          "year": 1958,
+          "manuell": 17107.07,
+          "automatik": 21533.0
+        },
+        {
+          "year": 1959,
+          "manuell": 23728.32,
+          "automatik": 42510.2
+        },
+        {
+          "year": 1960,
+          "manuell": 15059.18,
+          "automatik": 20679.8
+        },
+        {
+          "year": 1961,
+          "manuell": 19151.54,
+          "automatik": 19297.5
+        },
+        {
+          "year": 1962,
+          "manuell": 18498.0,
+          "automatik": 20762.25
+        },
+        {
+          "year": 1963,
+          "manuell": 24234.36,
+          "automatik": 19940.0
+        },
+        {
+          "year": 1964,
+          "manuell": 22783.67,
+          "automatik": 17158.9
+        },
+        {
+          "year": 1965,
+          "manuell": 21503.06,
+          "automatik": 24478.53
+        },
+        {
+          "year": 1966,
+          "manuell": 15361.03,
+          "automatik": 25957.31
+        },
+        {
+          "year": 1967,
+          "manuell": 22851.05,
+          "automatik": 24833.58
+        },
+        {
+          "year": 1968,
+          "manuell": 17655.72,
+          "automatik": 19377.58
+        },
+        {
+          "year": 1969,
+          "manuell": 16902.41,
+          "automatik": 19131.45
+        },
+        {
+          "year": 1970,
+          "manuell": 13496.09,
+          "automatik": 21325.88
+        },
+        {
+          "year": 1971,
+          "manuell": 14298.28,
+          "automatik": 17683.52
+        },
+        {
+          "year": 1972,
+          "manuell": 14697.85,
+          "automatik": 14585.91
+        },
+        {
+          "year": 1973,
+          "manuell": 15399.83,
+          "automatik": 13665.14
+        },
+        {
+          "year": 1974,
+          "manuell": 14084.1,
+          "automatik": 11959.97
+        },
+        {
+          "year": 1975,
+          "manuell": 11177.91,
+          "automatik": 10850.3
+        },
+        {
+          "year": 1976,
+          "manuell": 9114.94,
+          "automatik": 12314.05
+        },
+        {
+          "year": 1977,
+          "manuell": 9587.87,
+          "automatik": 10911.58
+        },
+        {
+          "year": 1978,
+          "manuell": 9480.11,
+          "automatik": 9486.12
+        },
+        {
+          "year": 1979,
+          "manuell": 9851.48,
+          "automatik": 8442.83
+        },
+        {
+          "year": 1980,
+          "manuell": 8341.16,
+          "automatik": 9088.47
+        },
+        {
+          "year": 1981,
+          "manuell": 8620.89,
+          "automatik": 9048.8
+        },
+        {
+          "year": 1982,
+          "manuell": 6914.08,
+          "automatik": 9740.74
+        },
+        {
+          "year": 1983,
+          "manuell": 7689.14,
+          "automatik": 8445.16
+        },
+        {
+          "year": 1984,
+          "manuell": 7768.65,
+          "automatik": 7185.57
+        },
+        {
+          "year": 1985,
+          "manuell": 6037.52,
+          "automatik": 8010.86
+        },
+        {
+          "year": 1986,
+          "manuell": 6697.11,
+          "automatik": 9286.66
+        },
+        {
+          "year": 1987,
+          "manuell": 5866.41,
+          "automatik": 5402.22
+        },
+        {
+          "year": 1988,
+          "manuell": 4389.89,
+          "automatik": 5133.31
+        },
+        {
+          "year": 1989,
+          "manuell": 4396.09,
+          "automatik": 4209.22
+        },
+        {
+          "year": 1990,
+          "manuell": 3329.19,
+          "automatik": 3823.07
+        },
+        {
+          "year": 1991,
+          "manuell": 2855.01,
+          "automatik": 4563.45
+        },
+        {
+          "year": 1992,
+          "manuell": 2722.14,
+          "automatik": 4065.78
+        },
+        {
+          "year": 1993,
+          "manuell": 1879.56,
+          "automatik": 4446.87
+        },
+        {
+          "year": 1994,
+          "manuell": 1748.59,
+          "automatik": 3563.76
+        },
+        {
+          "year": 1995,
+          "manuell": 1452.55,
+          "automatik": 3321.69
+        },
+        {
+          "year": 1996,
+          "manuell": 1396.85,
+          "automatik": 2769.08
+        },
+        {
+          "year": 1997,
+          "manuell": 1402.25,
+          "automatik": 2430.38
+        },
+        {
+          "year": 1998,
+          "manuell": 1605.28,
+          "automatik": 2478.78
+        },
+        {
+          "year": 1999,
+          "manuell": 1621.19,
+          "automatik": 2818.44
+        },
+        {
+          "year": 2000,
+          "manuell": 1906.16,
+          "automatik": 3182.82
+        },
+        {
+          "year": 2001,
+          "manuell": 2374.94,
+          "automatik": 3705.74
+        },
+        {
+          "year": 2002,
+          "manuell": 2688.88,
+          "automatik": 4838.19
+        },
+        {
+          "year": 2003,
+          "manuell": 3154.53,
+          "automatik": 5719.75
+        },
+        {
+          "year": 2004,
+          "manuell": 3960.58,
+          "automatik": 6916.38
+        },
+        {
+          "year": 2005,
+          "manuell": 4599.41,
+          "automatik": 8191.36
+        },
+        {
+          "year": 2006,
+          "manuell": 5741.87,
+          "automatik": 9965.6
+        },
+        {
+          "year": 2007,
+          "manuell": 6808.29,
+          "automatik": 11607.23
+        },
+        {
+          "year": 2008,
+          "manuell": 7983.6,
+          "automatik": 13512.65
+        },
+        {
+          "year": 2009,
+          "manuell": 8331.81,
+          "automatik": 15633.04
+        },
+        {
+          "year": 2010,
+          "manuell": 10443.05,
+          "automatik": 18328.55
+        },
+        {
+          "year": 2011,
+          "manuell": 11872.5,
+          "automatik": 20323.18
+        },
+        {
+          "year": 2012,
+          "manuell": 13030.95,
+          "automatik": 23378.88
+        },
+        {
+          "year": 2013,
+          "manuell": 14958.46,
+          "automatik": 26532.65
+        },
+        {
+          "year": 2014,
+          "manuell": 17707.45,
+          "automatik": 30137.64
+        },
+        {
+          "year": 2015,
+          "manuell": 20033.19,
+          "automatik": 35642.12
+        },
+        {
+          "year": 2016,
+          "manuell": 3047.16,
+          "automatik": 9861.57
+        }
+      ]
+    },
+    "damage_penalty": {
+      "avg_price_no_damage": 7204.94,
+      "avg_price_damaged": 2340.56,
+      "penalty_pct": -67.51
+    },
+    "liquidity_speed": [
+      {
+        "brand": "opel",
+        "model": "zafira",
+        "avg_days": 7.55,
+        "count": 2499
+      },
+      {
+        "brand": "opel",
+        "model": "vivaro",
+        "avg_days": 7.62,
+        "count": 291
+      },
+      {
+        "brand": "honda",
+        "model": "jazz",
+        "avg_days": 7.63,
+        "count": 274
+      },
+      {
+        "brand": "ford",
+        "model": "galaxy",
+        "avg_days": 7.64,
+        "count": 957
+      },
+      {
+        "brand": "citroen",
+        "model": "berlingo",
+        "avg_days": 7.73,
+        "count": 685
+      },
+      {
+        "brand": "hyundai",
+        "model": "getz",
+        "avg_days": 7.78,
+        "count": 340
+      },
+      {
+        "brand": "seat",
+        "model": "arosa",
+        "avg_days": 7.9,
+        "count": 713
+      },
+      {
+        "brand": "dacia",
+        "model": "logan",
+        "avg_days": 7.91,
+        "count": 281
+      },
+      {
+        "brand": "ford",
+        "model": "ka",
+        "avg_days": 7.92,
+        "count": 2040
+      },
+      {
+        "brand": "opel",
+        "model": "corsa",
+        "avg_days": 7.92,
+        "count": 10123
+      },
+      {
+        "brand": "fiat",
+        "model": "punto",
+        "avg_days": 8.04,
+        "count": 2629
+      },
+      {
+        "brand": "renault",
+        "model": "scenic",
+        "avg_days": 8.05,
+        "count": 1130
+      },
+      {
+        "brand": "mercedes_benz",
+        "model": "sprinter",
+        "avg_days": 8.09,
+        "count": 610
+      },
+      {
+        "brand": "nissan",
+        "model": "micra",
+        "avg_days": 8.11,
+        "count": 1378
+      },
+      {
+        "brand": "citroen",
+        "model": "c2",
+        "avg_days": 8.12,
+        "count": 335
+      },
+      {
+        "brand": "renault",
+        "model": "twingo",
+        "avg_days": 8.13,
+        "count": 3725
+      },
+      {
+        "brand": "volkswagen",
+        "model": "lupo",
+        "avg_days": 8.15,
+        "count": 2132
+      },
+      {
+        "brand": "opel",
+        "model": "agila",
+        "avg_days": 8.17,
+        "count": 339
+      },
+      {
+        "brand": "opel",
+        "model": "vectra",
+        "avg_days": 8.17,
+        "count": 3480
+      },
+      {
+        "brand": "chevrolet",
+        "model": "matiz",
+        "avg_days": 8.18,
+        "count": 229
+      }
+    ],
+    "odo_impact": [
+      {
+        "km": 5000,
+        "avg_price": 10362.22,
+        "count": 3325
+      },
+      {
+        "km": 10000,
+        "avg_price": 22089.71,
+        "count": 1553
+      },
+      {
+        "km": 20000,
+        "avg_price": 18041.65,
+        "count": 4836
+      },
+      {
+        "km": 30000,
+        "avg_price": 16540.38,
+        "count": 5390
+      },
+      {
+        "km": 40000,
+        "avg_price": 15424.02,
+        "count": 5852
+      },
+      {
+        "km": 50000,
+        "avg_price": 13677.71,
+        "count": 6918
+      },
+      {
+        "km": 60000,
+        "avg_price": 12236.06,
+        "count": 7952
+      },
+      {
+        "km": 70000,
+        "avg_price": 11153.65,
+        "count": 8882
+      },
+      {
+        "km": 80000,
+        "avg_price": 9898.08,
+        "count": 9969
+      },
+      {
+        "km": 90000,
+        "avg_price": 8901.37,
+        "count": 11184
+      },
+      {
+        "km": 100000,
+        "avg_price": 8123.09,
+        "count": 13774
+      },
+      {
+        "km": 125000,
+        "avg_price": 6530.72,
+        "count": 33305
+      },
+      {
+        "km": 150000,
+        "avg_price": 3979.33,
+        "count": 198828
+      }
+    ],
+    "power_price": {
+      "correlation": 0.58,
+      "popular_range": [
+        {
+          "bin_label": "[100, 150)",
+          "count": 115763
+        },
+        {
+          "bin_label": "[50, 100)",
+          "count": 101191
+        },
+        {
+          "bin_label": "[150, 200)",
+          "count": 57722
+        },
+        {
+          "bin_label": "[200, 250)",
+          "count": 19836
+        },
+        {
+          "bin_label": "[250, 300)",
+          "count": 5935
+        }
+      ],
+      "by_power_bin": [
+        {
+          "bin_label": "[0, 50)",
+          "avg_price": 1697.38,
+          "count": 4683
+        },
+        {
+          "bin_label": "[50, 100)",
+          "avg_price": 2678.19,
+          "count": 101191
+        },
+        {
+          "bin_label": "[100, 150)",
+          "avg_price": 5270.89,
+          "count": 115763
+        },
+        {
+          "bin_label": "[150, 200)",
+          "avg_price": 8755.77,
+          "count": 57722
+        },
+        {
+          "bin_label": "[200, 250)",
+          "avg_price": 13588.8,
+          "count": 19836
+        },
+        {
+          "bin_label": "[250, 300)",
+          "avg_price": 16951.83,
+          "count": 5935
+        },
+        {
+          "bin_label": "[300, 350)",
+          "avg_price": 21979.64,
+          "count": 4119
+        },
+        {
+          "bin_label": "[350, 400)",
+          "avg_price": 29136.26,
+          "count": 1061
+        },
+        {
+          "bin_label": "[400, 450)",
+          "avg_price": 38633.91,
+          "count": 690
+        },
+        {
+          "bin_label": "[450, 500)",
+          "avg_price": 38118.76,
+          "count": 331
+        },
+        {
+          "bin_label": "[500, 550)",
+          "avg_price": 40677.99,
+          "count": 310
+        },
+        {
+          "bin_label": "[550, 600)",
+          "avg_price": 59871.72,
+          "count": 115
+        },
+        {
+          "bin_label": "[600, 650)",
+          "avg_price": 27449.75,
+          "count": 12
+        }
+      ]
+    },
+    "geo_hotspots": [
+      {
+        "lat": 52.5,
+        "lon": 13.4,
+        "count": 6317,
+        "avg_price": 6269.58
+      },
+      {
+        "lat": 48.1,
+        "lon": 11.6,
+        "count": 4134,
+        "avg_price": 9379.97
+      },
+      {
+        "lat": 50.9,
+        "lon": 7.0,
+        "count": 3524,
+        "avg_price": 6746.14
+      },
+      {
+        "lat": 50.1,
+        "lon": 8.7,
+        "count": 3193,
+        "avg_price": 7357.42
+      },
+      {
+        "lat": 53.6,
+        "lon": 10.0,
+        "count": 2821,
+        "avg_price": 6804.15
+      },
+      {
+        "lat": 51.5,
+        "lon": 7.0,
+        "count": 2501,
+        "avg_price": 5522.19
+      },
+      {
+        "lat": 52.4,
+        "lon": 9.7,
+        "count": 2465,
+        "avg_price": 6565.49
+      },
+      {
+        "lat": 51.5,
+        "lon": 7.5,
+        "count": 2458,
+        "avg_price": 5741.45
+      },
+      {
+        "lat": 51.5,
+        "lon": 7.2,
+        "count": 2255,
+        "avg_price": 5674.87
+      },
+      {
+        "lat": 51.4,
+        "lon": 6.8,
+        "count": 2023,
+        "avg_price": 5068.66
+      },
+      {
+        "lat": 49.4,
+        "lon": 11.1,
+        "count": 2011,
+        "avg_price": 7073.22
+      },
+      {
+        "lat": 53.1,
+        "lon": 8.8,
+        "count": 1943,
+        "avg_price": 5673.16
+      },
+      {
+        "lat": 51.2,
+        "lon": 6.8,
+        "count": 1814,
+        "avg_price": 6366.7
+      },
+      {
+        "lat": 53.6,
+        "lon": 10.1,
+        "count": 1512,
+        "avg_price": 6755.03
+      },
+      {
+        "lat": 51.3,
+        "lon": 7.2,
+        "count": 1508,
+        "avg_price": 5289.39
+      },
+      {
+        "lat": 51.5,
+        "lon": 7.1,
+        "count": 1495,
+        "avg_price": 5277.87
+      },
+      {
+        "lat": 52.0,
+        "lon": 8.5,
+        "count": 1486,
+        "avg_price": 5892.08
+      },
+      {
+        "lat": 51.5,
+        "lon": 6.9,
+        "count": 1458,
+        "avg_price": 5258.53
+      },
+      {
+        "lat": 51.3,
+        "lon": 12.4,
+        "count": 1317,
+        "avg_price": 5529.77
+      },
+      {
+        "lat": 50.1,
+        "lon": 8.2,
+        "count": 1283,
+        "avg_price": 7015.44
+      },
+      {
+        "lat": 52.4,
+        "lon": 13.4,
+        "count": 1243,
+        "avg_price": 5986.59
+      },
+      {
+        "lat": 48.8,
+        "lon": 9.2,
+        "count": 1197,
+        "avg_price": 8412.32
+      },
+      {
+        "lat": 52.6,
+        "lon": 13.3,
+        "count": 1186,
+        "avg_price": 5539.58
+      },
+      {
+        "lat": 50.0,
+        "lon": 8.3,
+        "count": 1174,
+        "avg_price": 6335.19
+      },
+      {
+        "lat": 48.4,
+        "lon": 10.9,
+        "count": 1151,
+        "avg_price": 6753.55
+      },
+      {
+        "lat": 50.8,
+        "lon": 6.1,
+        "count": 1098,
+        "avg_price": 6152.23
+      },
+      {
+        "lat": 51.0,
+        "lon": 13.8,
+        "count": 1082,
+        "avg_price": 6073.97
+      },
+      {
+        "lat": 52.3,
+        "lon": 10.5,
+        "count": 1012,
+        "avg_price": 7399.49
+      },
+      {
+        "lat": 53.9,
+        "lon": 10.7,
+        "count": 1010,
+        "avg_price": 4678.46
+      },
+      {
+        "lat": 51.2,
+        "lon": 6.4,
+        "count": 1006,
+        "avg_price": 5733.47
+      }
+    ],
+    "underpriced_alerts": [
+      {
+        "brand": "chevrolet",
+        "model": "matiz",
+        "yearOfRegistration": 2005,
+        "kilometer": 90000,
+        "price": 500,
+        "powerPS": 64,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 2,
+        "postalCode": 95173
+      },
+      {
+        "brand": "volkswagen",
+        "model": "golf",
+        "yearOfRegistration": 2016,
+        "kilometer": 125000,
+        "price": 500,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 6,
+        "postalCode": 32339
+      },
+      {
+        "brand": "citroen",
+        "model": "andere",
+        "yearOfRegistration": 2016,
+        "kilometer": 125000,
+        "price": 500,
+        "powerPS": 75,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 20,
+        "postalCode": 16278
+      },
+      {
+        "brand": "ford",
+        "model": "ka",
+        "yearOfRegistration": 2007,
+        "kilometer": 70000,
+        "price": 500,
+        "powerPS": 70,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 0,
+        "postalCode": 35633
+      },
+      {
+        "brand": "ford",
+        "model": "ka",
+        "yearOfRegistration": 2004,
+        "kilometer": 100000,
+        "price": 500,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 16,
+        "postalCode": 26316
+      },
+      {
+        "brand": "lancia",
+        "model": "ypsilon",
+        "yearOfRegistration": 2006,
+        "kilometer": 125000,
+        "price": 500,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 0,
+        "postalCode": 9661
+      },
+      {
+        "brand": "fiat",
+        "model": "punto",
+        "yearOfRegistration": 2003,
+        "kilometer": 125000,
+        "price": 500,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 21,
+        "postalCode": 59439
+      },
+      {
+        "brand": "peugeot",
+        "model": "andere",
+        "yearOfRegistration": 2016,
+        "kilometer": 125000,
+        "price": 500,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 14,
+        "postalCode": 73252
+      },
+      {
+        "brand": "fiat",
+        "model": "punto",
+        "yearOfRegistration": 2003,
+        "kilometer": 100000,
+        "price": 500,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 0,
+        "postalCode": 80999
+      },
+      {
+        "brand": "volkswagen",
+        "model": "golf",
+        "yearOfRegistration": 2016,
+        "kilometer": 100000,
+        "price": 500,
+        "powerPS": 75,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 0,
+        "postalCode": 28832
+      },
+      {
+        "brand": "fiat",
+        "model": "punto",
+        "yearOfRegistration": 2003,
+        "kilometer": 100000,
+        "price": 500,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 0,
+        "postalCode": 80999
+      },
+      {
+        "brand": "seat",
+        "model": "ibiza",
+        "yearOfRegistration": 2016,
+        "kilometer": 5000,
+        "price": 500,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 10,
+        "postalCode": 54662
+      },
+      {
+        "brand": "audi",
+        "model": "q5",
+        "yearOfRegistration": 2015,
+        "kilometer": 10000,
+        "price": 510,
+        "powerPS": 163,
+        "gearbox": "automatik",
+        "vehicleType": "suv",
+        "days_listed": 19,
+        "postalCode": 97421
+      },
+      {
+        "brand": "kia",
+        "model": "sorento",
+        "yearOfRegistration": 2015,
+        "kilometer": 30000,
+        "price": 514,
+        "powerPS": 200,
+        "gearbox": "automatik",
+        "vehicleType": "suv",
+        "days_listed": 30,
+        "postalCode": 95339
+      },
+      {
+        "brand": "bmw",
+        "model": "5er",
+        "yearOfRegistration": 2013,
+        "kilometer": 60000,
+        "price": 517,
+        "powerPS": 184,
+        "gearbox": "automatik",
+        "vehicleType": "kombi",
+        "days_listed": 11,
+        "postalCode": 80639
+      },
+      {
+        "brand": "mini",
+        "model": "cooper",
+        "yearOfRegistration": 2015,
+        "kilometer": 20000,
+        "price": 519,
+        "powerPS": 192,
+        "gearbox": "automatik",
+        "vehicleType": "kleinwagen",
+        "days_listed": 23,
+        "postalCode": 81373
+      },
+      {
+        "brand": "audi",
+        "model": "a8",
+        "yearOfRegistration": 2012,
+        "kilometer": 50000,
+        "price": 523,
+        "powerPS": 250,
+        "gearbox": "automatik",
+        "vehicleType": "limousine",
+        "days_listed": 22,
+        "postalCode": 48739
+      },
+      {
+        "brand": "opel",
+        "model": "astra",
+        "yearOfRegistration": 2016,
+        "kilometer": 125000,
+        "price": 525,
+        "powerPS": 75,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 12,
+        "postalCode": 59969
+      },
+      {
+        "brand": "mini",
+        "model": "cooper",
+        "yearOfRegistration": 2014,
+        "kilometer": 30000,
+        "price": 531,
+        "powerPS": 192,
+        "gearbox": "automatik",
+        "vehicleType": "kleinwagen",
+        "days_listed": 16,
+        "postalCode": 64285
+      },
+      {
+        "brand": "bmw",
+        "model": "andere",
+        "yearOfRegistration": 2015,
+        "kilometer": 20000,
+        "price": 536,
+        "powerPS": 190,
+        "gearbox": "automatik",
+        "vehicleType": "kombi",
+        "days_listed": 18,
+        "postalCode": 53604
+      },
+      {
+        "brand": "volkswagen",
+        "model": "golf",
+        "yearOfRegistration": 2016,
+        "kilometer": 125000,
+        "price": 550,
+        "powerPS": 75,
+        "gearbox": "automatik",
+        "vehicleType": NaN,
+        "days_listed": 2,
+        "postalCode": 56357
+      },
+      {
+        "brand": "ford",
+        "model": "ka",
+        "yearOfRegistration": 2005,
+        "kilometer": 100000,
+        "price": 550,
+        "powerPS": 60,
+        "gearbox": NaN,
+        "vehicleType": "kleinwagen",
+        "days_listed": 0,
+        "postalCode": 96279
+      },
+      {
+        "brand": "ford",
+        "model": "fiesta",
+        "yearOfRegistration": 2016,
+        "kilometer": 100000,
+        "price": 550,
+        "powerPS": 50,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 0,
+        "postalCode": 6844
+      },
+      {
+        "brand": "rover",
+        "model": "andere",
+        "yearOfRegistration": 2016,
+        "kilometer": 5000,
+        "price": 550,
+        "powerPS": 120,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 4,
+        "postalCode": 22527
+      },
+      {
+        "brand": "bmw",
+        "model": "andere",
+        "yearOfRegistration": 2015,
+        "kilometer": 40000,
+        "price": 550,
+        "powerPS": 380,
+        "gearbox": "automatik",
+        "vehicleType": "coupe",
+        "days_listed": 29,
+        "postalCode": 67346
+      },
+      {
+        "brand": "ford",
+        "model": "ka",
+        "yearOfRegistration": 2016,
+        "kilometer": 100000,
+        "price": 550,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 5,
+        "postalCode": 8412
+      },
+      {
+        "brand": "audi",
+        "model": "a6",
+        "yearOfRegistration": 2005,
+        "kilometer": 20000,
+        "price": 550,
+        "powerPS": 224,
+        "gearbox": "manuell",
+        "vehicleType": "limousine",
+        "days_listed": 5,
+        "postalCode": 75015
+      },
+      {
+        "brand": "renault",
+        "model": "twingo",
+        "yearOfRegistration": 2003,
+        "kilometer": 125000,
+        "price": 550,
+        "powerPS": 75,
+        "gearbox": "manuell",
+        "vehicleType": "limousine",
+        "days_listed": 4,
+        "postalCode": 35510
+      },
+      {
+        "brand": "renault",
+        "model": "clio",
+        "yearOfRegistration": 2016,
+        "kilometer": 100000,
+        "price": 550,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 2,
+        "postalCode": 82205
+      },
+      {
+        "brand": "volkswagen",
+        "model": "golf",
+        "yearOfRegistration": 2016,
+        "kilometer": 5000,
+        "price": 555,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 2,
+        "postalCode": 39307
+      },
+      {
+        "brand": "ford",
+        "model": "mondeo",
+        "yearOfRegistration": 2016,
+        "kilometer": 125000,
+        "price": 555,
+        "powerPS": 115,
+        "gearbox": NaN,
+        "vehicleType": NaN,
+        "days_listed": 2,
+        "postalCode": 36179
+      },
+      {
+        "brand": "bmw",
+        "model": "andere",
+        "yearOfRegistration": 2015,
+        "kilometer": 20000,
+        "price": 576,
+        "powerPS": 143,
+        "gearbox": "automatik",
+        "vehicleType": "coupe",
+        "days_listed": 12,
+        "postalCode": 66629
+      },
+      {
+        "brand": "bmw",
+        "model": "andere",
+        "yearOfRegistration": 2015,
+        "kilometer": 20000,
+        "price": 576,
+        "powerPS": 143,
+        "gearbox": "automatik",
+        "vehicleType": "coupe",
+        "days_listed": 27,
+        "postalCode": 66629
+      },
+      {
+        "brand": "bmw",
+        "model": "andere",
+        "yearOfRegistration": 2015,
+        "kilometer": 20000,
+        "price": 576,
+        "powerPS": 143,
+        "gearbox": "automatik",
+        "vehicleType": "coupe",
+        "days_listed": 13,
+        "postalCode": 66629
+      },
+      {
+        "brand": "bmw",
+        "model": "5er",
+        "yearOfRegistration": 2014,
+        "kilometer": 40000,
+        "price": 580,
+        "powerPS": 258,
+        "gearbox": "automatik",
+        "vehicleType": "limousine",
+        "days_listed": 39,
+        "postalCode": 70178
+      },
+      {
+        "brand": "bmw",
+        "model": "andere",
+        "yearOfRegistration": 2014,
+        "kilometer": 30000,
+        "price": 593,
+        "powerPS": 326,
+        "gearbox": "manuell",
+        "vehicleType": "coupe",
+        "days_listed": 28,
+        "postalCode": 90427
+      },
+      {
+        "brand": "bmw",
+        "model": "1er",
+        "yearOfRegistration": 2014,
+        "kilometer": 100000,
+        "price": 599,
+        "powerPS": 184,
+        "gearbox": "manuell",
+        "vehicleType": "limousine",
+        "days_listed": 1,
+        "postalCode": 84503
+      },
+      {
+        "brand": "ford",
+        "model": "fiesta",
+        "yearOfRegistration": 2016,
+        "kilometer": 125000,
+        "price": 599,
+        "powerPS": 75,
+        "gearbox": NaN,
+        "vehicleType": NaN,
+        "days_listed": 0,
+        "postalCode": 27570
+      },
+      {
+        "brand": "ford",
+        "model": "fiesta",
+        "yearOfRegistration": 2003,
+        "kilometer": 125000,
+        "price": 600,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 0,
+        "postalCode": 47798
+      },
+      {
+        "brand": "lada",
+        "model": "andere",
+        "yearOfRegistration": 2005,
+        "kilometer": 80000,
+        "price": 600,
+        "powerPS": 90,
+        "gearbox": "manuell",
+        "vehicleType": "kombi",
+        "days_listed": 21,
+        "postalCode": 67661
+      },
+      {
+        "brand": "fiat",
+        "model": "punto",
+        "yearOfRegistration": 2003,
+        "kilometer": 125000,
+        "price": 600,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 4,
+        "postalCode": 51379
+      },
+      {
+        "brand": "volkswagen",
+        "model": "polo",
+        "yearOfRegistration": 2016,
+        "kilometer": 90000,
+        "price": 600,
+        "powerPS": 50,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 2,
+        "postalCode": 27211
+      },
+      {
+        "brand": "ford",
+        "model": "fiesta",
+        "yearOfRegistration": 2016,
+        "kilometer": 125000,
+        "price": 600,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 8,
+        "postalCode": 78126
+      },
+      {
+        "brand": "renault",
+        "model": "clio",
+        "yearOfRegistration": 2003,
+        "kilometer": 125000,
+        "price": 600,
+        "powerPS": 58,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 0,
+        "postalCode": 23558
+      },
+      {
+        "brand": "citroen",
+        "model": "andere",
+        "yearOfRegistration": 2003,
+        "kilometer": 80000,
+        "price": 600,
+        "powerPS": 44,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 1,
+        "postalCode": 7422
+      },
+      {
+        "brand": "fiat",
+        "model": "punto",
+        "yearOfRegistration": 2016,
+        "kilometer": 5000,
+        "price": 600,
+        "powerPS": 75,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 14,
+        "postalCode": 74078
+      },
+      {
+        "brand": "opel",
+        "model": "agila",
+        "yearOfRegistration": 2006,
+        "kilometer": 90000,
+        "price": 600,
+        "powerPS": 75,
+        "gearbox": "manuell",
+        "vehicleType": "limousine",
+        "days_listed": 1,
+        "postalCode": 10713
+      },
+      {
+        "brand": "nissan",
+        "model": "primera",
+        "yearOfRegistration": 2016,
+        "kilometer": 125000,
+        "price": 600,
+        "powerPS": 95,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 4,
+        "postalCode": 26419
+      },
+      {
+        "brand": "fiat",
+        "model": "punto",
+        "yearOfRegistration": 2016,
+        "kilometer": 125000,
+        "price": 620,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 2,
+        "postalCode": 48282
+      },
+      {
+        "brand": "opel",
+        "model": "astra",
+        "yearOfRegistration": 2016,
+        "kilometer": 5000,
+        "price": 622,
+        "powerPS": 74,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 7,
+        "postalCode": 22111
+      },
+      {
+        "brand": "mercedes_benz",
+        "model": "e_klasse",
+        "yearOfRegistration": 2013,
+        "kilometer": 50000,
+        "price": 639,
+        "powerPS": 265,
+        "gearbox": "automatik",
+        "vehicleType": "cabrio",
+        "days_listed": 15,
+        "postalCode": 74538
+      },
+      {
+        "brand": "audi",
+        "model": "a5",
+        "yearOfRegistration": 2015,
+        "kilometer": 30000,
+        "price": 647,
+        "powerPS": 190,
+        "gearbox": "automatik",
+        "vehicleType": "cabrio",
+        "days_listed": 0,
+        "postalCode": 33619
+      },
+      {
+        "brand": "hyundai",
+        "model": "getz",
+        "yearOfRegistration": 2016,
+        "kilometer": 5000,
+        "price": 649,
+        "powerPS": 82,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 0,
+        "postalCode": 84503
+      },
+      {
+        "brand": "volkswagen",
+        "model": "golf",
+        "yearOfRegistration": 2016,
+        "kilometer": 125000,
+        "price": 649,
+        "powerPS": 75,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 1,
+        "postalCode": 90455
+      },
+      {
+        "brand": "ford",
+        "model": "mondeo",
+        "yearOfRegistration": 2005,
+        "kilometer": 5000,
+        "price": 649,
+        "powerPS": 125,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 0,
+        "postalCode": 84503
+      },
+      {
+        "brand": "suzuki",
+        "model": "andere",
+        "yearOfRegistration": 2005,
+        "kilometer": 70000,
+        "price": 650,
+        "powerPS": 75,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 19,
+        "postalCode": 50354
+      },
+      {
+        "brand": "skoda",
+        "model": "octavia",
+        "yearOfRegistration": 2016,
+        "kilometer": 5000,
+        "price": 699,
+        "powerPS": 116,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 0,
+        "postalCode": 7318
+      },
+      {
+        "brand": "suzuki",
+        "model": "andere",
+        "yearOfRegistration": 2004,
+        "kilometer": 125000,
+        "price": 699,
+        "powerPS": 63,
+        "gearbox": "automatik",
+        "vehicleType": "kleinwagen",
+        "days_listed": 4,
+        "postalCode": 9405
+      },
+      {
+        "brand": "volkswagen",
+        "model": "polo",
+        "yearOfRegistration": 2016,
+        "kilometer": 5000,
+        "price": 699,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 3,
+        "postalCode": 51069
+      },
+      {
+        "brand": "suzuki",
+        "model": "andere",
+        "yearOfRegistration": 2004,
+        "kilometer": 125000,
+        "price": 700,
+        "powerPS": 63,
+        "gearbox": "automatik",
+        "vehicleType": "kleinwagen",
+        "days_listed": 0,
+        "postalCode": 9405
+      },
+      {
+        "brand": "lada",
+        "model": "andere",
+        "yearOfRegistration": 2004,
+        "kilometer": 70000,
+        "price": 700,
+        "powerPS": 91,
+        "gearbox": "manuell",
+        "vehicleType": "kombi",
+        "days_listed": 2,
+        "postalCode": 13509
+      },
+      {
+        "brand": "lada",
+        "model": "andere",
+        "yearOfRegistration": 2004,
+        "kilometer": 70000,
+        "price": 700,
+        "powerPS": 91,
+        "gearbox": "manuell",
+        "vehicleType": "kombi",
+        "days_listed": 2,
+        "postalCode": 13507
+      },
+      {
+        "brand": "suzuki",
+        "model": "andere",
+        "yearOfRegistration": 2003,
+        "kilometer": 90000,
+        "price": 700,
+        "powerPS": 63,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 0,
+        "postalCode": 82178
+      },
+      {
+        "brand": "chevrolet",
+        "model": "andere",
+        "yearOfRegistration": 2005,
+        "kilometer": 125000,
+        "price": 700,
+        "powerPS": 94,
+        "gearbox": "manuell",
+        "vehicleType": "andere",
+        "days_listed": 0,
+        "postalCode": 51103
+      },
+      {
+        "brand": "volkswagen",
+        "model": "lupo",
+        "yearOfRegistration": 2016,
+        "kilometer": 125000,
+        "price": 700,
+        "powerPS": 50,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 3,
+        "postalCode": 64354
+      },
+      {
+        "brand": "peugeot",
+        "model": "2_reihe",
+        "yearOfRegistration": 2016,
+        "kilometer": 125000,
+        "price": 700,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 1,
+        "postalCode": 12249
+      },
+      {
+        "brand": "daewoo",
+        "model": "matiz",
+        "yearOfRegistration": 2005,
+        "kilometer": 125000,
+        "price": 730,
+        "powerPS": 64,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 0,
+        "postalCode": 39393
+      },
+      {
+        "brand": "audi",
+        "model": "a5",
+        "yearOfRegistration": 2011,
+        "kilometer": 5000,
+        "price": 749,
+        "powerPS": 265,
+        "gearbox": "automatik",
+        "vehicleType": "cabrio",
+        "days_listed": 0,
+        "postalCode": 66589
+      },
+      {
+        "brand": "daewoo",
+        "model": "matiz",
+        "yearOfRegistration": 2005,
+        "kilometer": 125000,
+        "price": 750,
+        "powerPS": 64,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 1,
+        "postalCode": 39393
+      },
+      {
+        "brand": "chevrolet",
+        "model": "matiz",
+        "yearOfRegistration": 2006,
+        "kilometer": 125000,
+        "price": 750,
+        "powerPS": 54,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 0,
+        "postalCode": 15806
+      },
+      {
+        "brand": "hyundai",
+        "model": "andere",
+        "yearOfRegistration": 2005,
+        "kilometer": 125000,
+        "price": 750,
+        "powerPS": 58,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 0,
+        "postalCode": 44263
+      },
+      {
+        "brand": "ford",
+        "model": "andere",
+        "yearOfRegistration": 2016,
+        "kilometer": 5000,
+        "price": 750,
+        "powerPS": 115,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 3,
+        "postalCode": 45772
+      },
+      {
+        "brand": "chevrolet",
+        "model": "andere",
+        "yearOfRegistration": 2007,
+        "kilometer": 100000,
+        "price": 750,
+        "powerPS": 94,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 5,
+        "postalCode": 99310
+      },
+      {
+        "brand": "opel",
+        "model": "astra",
+        "yearOfRegistration": 2016,
+        "kilometer": 5000,
+        "price": 750,
+        "powerPS": 75,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 2,
+        "postalCode": 38122
+      },
+      {
+        "brand": "chevrolet",
+        "model": "matiz",
+        "yearOfRegistration": 2006,
+        "kilometer": 125000,
+        "price": 750,
+        "powerPS": 54,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 0,
+        "postalCode": 15806
+      },
+      {
+        "brand": "ford",
+        "model": "focus",
+        "yearOfRegistration": 2016,
+        "kilometer": 20000,
+        "price": 750,
+        "powerPS": 131,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 0,
+        "postalCode": 66578
+      },
+      {
+        "brand": "honda",
+        "model": "civic",
+        "yearOfRegistration": 2016,
+        "kilometer": 125000,
+        "price": 777,
+        "powerPS": 90,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 1,
+        "postalCode": 60386
+      },
+      {
+        "brand": "volkswagen",
+        "model": "touareg",
+        "yearOfRegistration": 2014,
+        "kilometer": 90000,
+        "price": 780,
+        "powerPS": 245,
+        "gearbox": "automatik",
+        "vehicleType": "suv",
+        "days_listed": 0,
+        "postalCode": 85622
+      },
+      {
+        "brand": "bmw",
+        "model": "m_reihe",
+        "yearOfRegistration": 2015,
+        "kilometer": 5000,
+        "price": 790,
+        "powerPS": 431,
+        "gearbox": "automatik",
+        "vehicleType": "coupe",
+        "days_listed": 2,
+        "postalCode": 74081
+      },
+      {
+        "brand": "mazda",
+        "model": "3_reihe",
+        "yearOfRegistration": 2016,
+        "kilometer": 125000,
+        "price": 800,
+        "powerPS": 107,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 6,
+        "postalCode": 10559
+      },
+      {
+        "brand": "renault",
+        "model": "clio",
+        "yearOfRegistration": 2016,
+        "kilometer": 20000,
+        "price": 800,
+        "powerPS": 75,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 6,
+        "postalCode": 99092
+      },
+      {
+        "brand": "smart",
+        "model": "fortwo",
+        "yearOfRegistration": 2003,
+        "kilometer": 125000,
+        "price": 800,
+        "powerPS": 61,
+        "gearbox": "automatik",
+        "vehicleType": "coupe",
+        "days_listed": 1,
+        "postalCode": 73663
+      },
+      {
+        "brand": "kia",
+        "model": "rio",
+        "yearOfRegistration": 2003,
+        "kilometer": 125000,
+        "price": 800,
+        "powerPS": 82,
+        "gearbox": "manuell",
+        "vehicleType": "kombi",
+        "days_listed": 0,
+        "postalCode": 32549
+      },
+      {
+        "brand": "renault",
+        "model": "clio",
+        "yearOfRegistration": 2016,
+        "kilometer": 20000,
+        "price": 800,
+        "powerPS": 58,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 0,
+        "postalCode": 44143
+      },
+      {
+        "brand": "suzuki",
+        "model": "andere",
+        "yearOfRegistration": 2004,
+        "kilometer": 125000,
+        "price": 800,
+        "powerPS": 63,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 0,
+        "postalCode": 73527
+      },
+      {
+        "brand": "chevrolet",
+        "model": "andere",
+        "yearOfRegistration": 2005,
+        "kilometer": 125000,
+        "price": 800,
+        "powerPS": 73,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 2,
+        "postalCode": 51766
+      },
+      {
+        "brand": "citroen",
+        "model": "berlingo",
+        "yearOfRegistration": 2003,
+        "kilometer": 125000,
+        "price": 800,
+        "powerPS": 75,
+        "gearbox": "manuell",
+        "vehicleType": "kombi",
+        "days_listed": 14,
+        "postalCode": 63741
+      },
+      {
+        "brand": "audi",
+        "model": "a5",
+        "yearOfRegistration": 2016,
+        "kilometer": 5000,
+        "price": 804,
+        "powerPS": 190,
+        "gearbox": "manuell",
+        "vehicleType": "cabrio",
+        "days_listed": 0,
+        "postalCode": 41352
+      },
+      {
+        "brand": "fiat",
+        "model": "andere",
+        "yearOfRegistration": 2016,
+        "kilometer": 50000,
+        "price": 830,
+        "powerPS": 31,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 4,
+        "postalCode": 96052
+      },
+      {
+        "brand": "kia",
+        "model": "rio",
+        "yearOfRegistration": 2003,
+        "kilometer": 125000,
+        "price": 850,
+        "powerPS": 82,
+        "gearbox": "manuell",
+        "vehicleType": "kombi",
+        "days_listed": 4,
+        "postalCode": 32549
+      },
+      {
+        "brand": "peugeot",
+        "model": "2_reihe",
+        "yearOfRegistration": 2003,
+        "kilometer": 90000,
+        "price": 850,
+        "powerPS": 75,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 3,
+        "postalCode": 25335
+      },
+      {
+        "brand": "opel",
+        "model": "astra",
+        "yearOfRegistration": 2016,
+        "kilometer": 5000,
+        "price": 850,
+        "powerPS": 101,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 1,
+        "postalCode": 44892
+      },
+      {
+        "brand": "peugeot",
+        "model": "2_reihe",
+        "yearOfRegistration": 2016,
+        "kilometer": 5000,
+        "price": 850,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 1,
+        "postalCode": 12249
+      },
+      {
+        "brand": "nissan",
+        "model": "andere",
+        "yearOfRegistration": 2016,
+        "kilometer": 125000,
+        "price": 850,
+        "powerPS": 101,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 1,
+        "postalCode": 19057
+      },
+      {
+        "brand": "opel",
+        "model": "astra",
+        "yearOfRegistration": 2016,
+        "kilometer": 125000,
+        "price": 850,
+        "powerPS": 75,
+        "gearbox": "automatik",
+        "vehicleType": NaN,
+        "days_listed": 19,
+        "postalCode": 32602
+      },
+      {
+        "brand": "mitsubishi",
+        "model": "andere",
+        "yearOfRegistration": 2004,
+        "kilometer": 125000,
+        "price": 850,
+        "powerPS": 84,
+        "gearbox": "manuell",
+        "vehicleType": "suv",
+        "days_listed": 0,
+        "postalCode": 97437
+      },
+      {
+        "brand": "peugeot",
+        "model": "2_reihe",
+        "yearOfRegistration": 2006,
+        "kilometer": 70000,
+        "price": 850,
+        "powerPS": 75,
+        "gearbox": "manuell",
+        "vehicleType": "limousine",
+        "days_listed": 1,
+        "postalCode": 72766
+      },
+      {
+        "brand": "volkswagen",
+        "model": "lupo",
+        "yearOfRegistration": 2016,
+        "kilometer": 100000,
+        "price": 888,
+        "powerPS": 54,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 2,
+        "postalCode": 90459
+      },
+      {
+        "brand": "daewoo",
+        "model": "kalos",
+        "yearOfRegistration": 2004,
+        "kilometer": 125000,
+        "price": 890,
+        "powerPS": 75,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 14,
+        "postalCode": 65199
+      },
+      {
+        "brand": "volkswagen",
+        "model": "andere",
+        "yearOfRegistration": 2016,
+        "kilometer": 5000,
+        "price": 890,
+        "powerPS": 75,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 6,
+        "postalCode": 52152
+      },
+      {
+        "brand": "citroen",
+        "model": "andere",
+        "yearOfRegistration": 2016,
+        "kilometer": 5000,
+        "price": 899,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 0,
+        "postalCode": 58095
+      },
+      {
+        "brand": "citroen",
+        "model": "c2",
+        "yearOfRegistration": 2004,
+        "kilometer": 125000,
+        "price": 900,
+        "powerPS": 73,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 0,
+        "postalCode": 66280
+      },
+      {
+        "brand": "opel",
+        "model": "agila",
+        "yearOfRegistration": 2016,
+        "kilometer": 90000,
+        "price": 900,
+        "powerPS": 58,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 1,
+        "postalCode": 55246
+      },
+      {
+        "brand": "hyundai",
+        "model": "andere",
+        "yearOfRegistration": 2003,
+        "kilometer": 125000,
+        "price": 900,
+        "powerPS": 84,
+        "gearbox": "manuell",
+        "vehicleType": "limousine",
+        "days_listed": 27,
+        "postalCode": 22119
+      },
+      {
+        "brand": "lada",
+        "model": "kalina",
+        "yearOfRegistration": 2008,
+        "kilometer": 125000,
+        "price": 900,
+        "powerPS": 86,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 8,
+        "postalCode": 98704
+      },
+      {
+        "brand": "smart",
+        "model": "forfour",
+        "yearOfRegistration": 2005,
+        "kilometer": 80000,
+        "price": 900,
+        "powerPS": 68,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 0,
+        "postalCode": 45896
+      },
+      {
+        "brand": "volkswagen",
+        "model": "golf",
+        "yearOfRegistration": 2016,
+        "kilometer": 60000,
+        "price": 900,
+        "powerPS": 90,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 22,
+        "postalCode": 85521
+      },
+      {
+        "brand": "volkswagen",
+        "model": "golf",
+        "yearOfRegistration": 2016,
+        "kilometer": 5000,
+        "price": 900,
+        "powerPS": 90,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 14,
+        "postalCode": 67659
+      },
+      {
+        "brand": "peugeot",
+        "model": "andere",
+        "yearOfRegistration": 2004,
+        "kilometer": 125000,
+        "price": 900,
+        "powerPS": 75,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 1,
+        "postalCode": 68159
+      },
+      {
+        "brand": "suzuki",
+        "model": "andere",
+        "yearOfRegistration": 2003,
+        "kilometer": 125000,
+        "price": 950,
+        "powerPS": 94,
+        "gearbox": "manuell",
+        "vehicleType": "suv",
+        "days_listed": 1,
+        "postalCode": 50969
+      },
+      {
+        "brand": "ford",
+        "model": "focus",
+        "yearOfRegistration": 2006,
+        "kilometer": 20000,
+        "price": 950,
+        "powerPS": 136,
+        "gearbox": "manuell",
+        "vehicleType": "kombi",
+        "days_listed": 0,
+        "postalCode": 21481
+      },
+      {
+        "brand": "chevrolet",
+        "model": "matiz",
+        "yearOfRegistration": 2007,
+        "kilometer": 125000,
+        "price": 950,
+        "powerPS": 52,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 1,
+        "postalCode": 61118
+      },
+      {
+        "brand": "suzuki",
+        "model": "andere",
+        "yearOfRegistration": 2003,
+        "kilometer": 125000,
+        "price": 950,
+        "powerPS": 94,
+        "gearbox": "manuell",
+        "vehicleType": "suv",
+        "days_listed": 1,
+        "postalCode": 50969
+      },
+      {
+        "brand": "volkswagen",
+        "model": "golf",
+        "yearOfRegistration": 2016,
+        "kilometer": 80000,
+        "price": 950,
+        "powerPS": 101,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 3,
+        "postalCode": 26506
+      },
+      {
+        "brand": "opel",
+        "model": "astra",
+        "yearOfRegistration": 2016,
+        "kilometer": 5000,
+        "price": 950,
+        "powerPS": 101,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 0,
+        "postalCode": 44892
+      },
+      {
+        "brand": "peugeot",
+        "model": "2_reihe",
+        "yearOfRegistration": 2004,
+        "kilometer": 125000,
+        "price": 950,
+        "powerPS": 109,
+        "gearbox": "manuell",
+        "vehicleType": "cabrio",
+        "days_listed": 0,
+        "postalCode": 85084
+      },
+      {
+        "brand": "renault",
+        "model": "kangoo",
+        "yearOfRegistration": 2016,
+        "kilometer": 100000,
+        "price": 950,
+        "powerPS": 55,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 1,
+        "postalCode": 26723
+      },
+      {
+        "brand": "suzuki",
+        "model": "swift",
+        "yearOfRegistration": 2003,
+        "kilometer": 125000,
+        "price": 980,
+        "powerPS": 53,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 13,
+        "postalCode": 69518
+      },
+      {
+        "brand": "mercedes_benz",
+        "model": "m_klasse",
+        "yearOfRegistration": 2015,
+        "kilometer": 10000,
+        "price": 989,
+        "powerPS": 258,
+        "gearbox": "automatik",
+        "vehicleType": "suv",
+        "days_listed": 10,
+        "postalCode": 72622
+      },
+      {
+        "brand": "kia",
+        "model": "rio",
+        "yearOfRegistration": 2003,
+        "kilometer": 125000,
+        "price": 990,
+        "powerPS": 97,
+        "gearbox": "manuell",
+        "vehicleType": "kombi",
+        "days_listed": 4,
+        "postalCode": 59174
+      },
+      {
+        "brand": "kia",
+        "model": "rio",
+        "yearOfRegistration": 2003,
+        "kilometer": 125000,
+        "price": 990,
+        "powerPS": 82,
+        "gearbox": "manuell",
+        "vehicleType": "kombi",
+        "days_listed": 2,
+        "postalCode": 32549
+      },
+      {
+        "brand": "audi",
+        "model": "andere",
+        "yearOfRegistration": 2008,
+        "kilometer": 5000,
+        "price": 990,
+        "powerPS": 420,
+        "gearbox": "manuell",
+        "vehicleType": "coupe",
+        "days_listed": 0,
+        "postalCode": 66589
+      },
+      {
+        "brand": "suzuki",
+        "model": "andere",
+        "yearOfRegistration": 2003,
+        "kilometer": 5000,
+        "price": 990,
+        "powerPS": 63,
+        "gearbox": "manuell",
+        "vehicleType": "limousine",
+        "days_listed": 0,
+        "postalCode": 13409
+      },
+      {
+        "brand": "daewoo",
+        "model": "matiz",
+        "yearOfRegistration": 2005,
+        "kilometer": 100000,
+        "price": 999,
+        "powerPS": 52,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 15,
+        "postalCode": 36199
+      },
+      {
+        "brand": "suzuki",
+        "model": "andere",
+        "yearOfRegistration": 2005,
+        "kilometer": 125000,
+        "price": 999,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 2,
+        "postalCode": 25335
+      },
+      {
+        "brand": "daewoo",
+        "model": "matiz",
+        "yearOfRegistration": 2003,
+        "kilometer": 125000,
+        "price": 999,
+        "powerPS": 52,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 14,
+        "postalCode": 44869
+      },
+      {
+        "brand": "chevrolet",
+        "model": "matiz",
+        "yearOfRegistration": 2005,
+        "kilometer": 70000,
+        "price": 999,
+        "powerPS": 52,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 2,
+        "postalCode": 90530
+      },
+      {
+        "brand": "dacia",
+        "model": "logan",
+        "yearOfRegistration": 2006,
+        "kilometer": 125000,
+        "price": 999,
+        "powerPS": 75,
+        "gearbox": "manuell",
+        "vehicleType": "limousine",
+        "days_listed": 4,
+        "postalCode": 45329
+      },
+      {
+        "brand": "fiat",
+        "model": "andere",
+        "yearOfRegistration": 2003,
+        "kilometer": 90000,
+        "price": 999,
+        "powerPS": 54,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 24,
+        "postalCode": 48712
+      },
+      {
+        "brand": "mercedes_benz",
+        "model": "a_klasse",
+        "yearOfRegistration": 2016,
+        "kilometer": 20000,
+        "price": 999,
+        "powerPS": 82,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 23,
+        "postalCode": 51063
+      },
+      {
+        "brand": "suzuki",
+        "model": "andere",
+        "yearOfRegistration": 2005,
+        "kilometer": 125000,
+        "price": 999,
+        "powerPS": 63,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 0,
+        "postalCode": 25335
+      },
+      {
+        "brand": "fiat",
+        "model": "andere",
+        "yearOfRegistration": 2005,
+        "kilometer": 125000,
+        "price": 999,
+        "powerPS": 75,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 21,
+        "postalCode": 97453
+      },
+      {
+        "brand": "renault",
+        "model": "andere",
+        "yearOfRegistration": 2006,
+        "kilometer": 30000,
+        "price": 999,
+        "powerPS": 177,
+        "gearbox": "automatik",
+        "vehicleType": "bus",
+        "days_listed": 2,
+        "postalCode": 76131
+      },
+      {
+        "brand": "ford",
+        "model": "focus",
+        "yearOfRegistration": 2003,
+        "kilometer": 125000,
+        "price": 999,
+        "powerPS": 116,
+        "gearbox": "manuell",
+        "vehicleType": "kombi",
+        "days_listed": 7,
+        "postalCode": 9405
+      },
+      {
+        "brand": "dacia",
+        "model": "logan",
+        "yearOfRegistration": 2006,
+        "kilometer": 125000,
+        "price": 999,
+        "powerPS": 75,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 0,
+        "postalCode": 12349
+      },
+      {
+        "brand": "citroen",
+        "model": "c5",
+        "yearOfRegistration": 2004,
+        "kilometer": 125000,
+        "price": 999,
+        "powerPS": 136,
+        "gearbox": "manuell",
+        "vehicleType": "kombi",
+        "days_listed": 6,
+        "postalCode": 28816
+      },
+      {
+        "brand": "chevrolet",
+        "model": "andere",
+        "yearOfRegistration": 2005,
+        "kilometer": 125000,
+        "price": 999,
+        "powerPS": 72,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 1,
+        "postalCode": 26197
+      },
+      {
+        "brand": "audi",
+        "model": "a4",
+        "yearOfRegistration": 2016,
+        "kilometer": 30000,
+        "price": 1000,
+        "powerPS": 125,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 2,
+        "postalCode": 6647
+      },
+      {
+        "brand": "citroen",
+        "model": "andere",
+        "yearOfRegistration": 2016,
+        "kilometer": 5000,
+        "price": 1000,
+        "powerPS": 60,
+        "gearbox": NaN,
+        "vehicleType": NaN,
+        "days_listed": 0,
+        "postalCode": 58675
+      },
+      {
+        "brand": "chevrolet",
+        "model": "matiz",
+        "yearOfRegistration": 2006,
+        "kilometer": 70000,
+        "price": 1000,
+        "powerPS": 67,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 1,
+        "postalCode": 21423
+      },
+      {
+        "brand": "citroen",
+        "model": "andere",
+        "yearOfRegistration": 2003,
+        "kilometer": 60000,
+        "price": 1000,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 4,
+        "postalCode": 8066
+      },
+      {
+        "brand": "hyundai",
+        "model": "getz",
+        "yearOfRegistration": 2006,
+        "kilometer": 125000,
+        "price": 1000,
+        "powerPS": 67,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 1,
+        "postalCode": 22885
+      },
+      {
+        "brand": "daewoo",
+        "model": "matiz",
+        "yearOfRegistration": 2003,
+        "kilometer": 60000,
+        "price": 1000,
+        "powerPS": 52,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 14,
+        "postalCode": 55481
+      },
+      {
+        "brand": "lada",
+        "model": "niva",
+        "yearOfRegistration": 2003,
+        "kilometer": 60000,
+        "price": 1000,
+        "powerPS": 82,
+        "gearbox": "manuell",
+        "vehicleType": "suv",
+        "days_listed": 6,
+        "postalCode": 38690
+      },
+      {
+        "brand": "hyundai",
+        "model": "getz",
+        "yearOfRegistration": 2006,
+        "kilometer": 125000,
+        "price": 1000,
+        "powerPS": 67,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 2,
+        "postalCode": 22885
+      },
+      {
+        "brand": "daewoo",
+        "model": "andere",
+        "yearOfRegistration": 2004,
+        "kilometer": 125000,
+        "price": 1049,
+        "powerPS": 95,
+        "gearbox": "manuell",
+        "vehicleType": "limousine",
+        "days_listed": 6,
+        "postalCode": 79856
+      },
+      {
+        "brand": "volkswagen",
+        "model": "golf",
+        "yearOfRegistration": 2016,
+        "kilometer": 90000,
+        "price": 1050,
+        "powerPS": 75,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 2,
+        "postalCode": 28790
+      },
+      {
+        "brand": "peugeot",
+        "model": "2_reihe",
+        "yearOfRegistration": 2004,
+        "kilometer": 20000,
+        "price": 1050,
+        "powerPS": 75,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 0,
+        "postalCode": 24640
+      },
+      {
+        "brand": "seat",
+        "model": "ibiza",
+        "yearOfRegistration": 2016,
+        "kilometer": 125000,
+        "price": 1050,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 2,
+        "postalCode": 59457
+      },
+      {
+        "brand": "seat",
+        "model": "ibiza",
+        "yearOfRegistration": 2016,
+        "kilometer": 125000,
+        "price": 1050,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 0,
+        "postalCode": 59457
+      },
+      {
+        "brand": "daewoo",
+        "model": "andere",
+        "yearOfRegistration": 2004,
+        "kilometer": 125000,
+        "price": 1099,
+        "powerPS": 95,
+        "gearbox": "manuell",
+        "vehicleType": "limousine",
+        "days_listed": 22,
+        "postalCode": 79856
+      },
+      {
+        "brand": "fiat",
+        "model": "andere",
+        "yearOfRegistration": 2003,
+        "kilometer": 70000,
+        "price": 1100,
+        "powerPS": 54,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 12,
+        "postalCode": 97616
+      },
+      {
+        "brand": "mitsubishi",
+        "model": "andere",
+        "yearOfRegistration": 2003,
+        "kilometer": 30000,
+        "price": 1100,
+        "powerPS": 111,
+        "gearbox": "manuell",
+        "vehicleType": "bus",
+        "days_listed": 30,
+        "postalCode": 64347
+      },
+      {
+        "brand": "volkswagen",
+        "model": "fox",
+        "yearOfRegistration": 2014,
+        "kilometer": 125000,
+        "price": 1100,
+        "powerPS": 54,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 0,
+        "postalCode": 24884
+      },
+      {
+        "brand": "citroen",
+        "model": "andere",
+        "yearOfRegistration": 2003,
+        "kilometer": 125000,
+        "price": 1100,
+        "powerPS": 116,
+        "gearbox": "manuell",
+        "vehicleType": "bus",
+        "days_listed": 2,
+        "postalCode": 24256
+      },
+      {
+        "brand": "daihatsu",
+        "model": "sirion",
+        "yearOfRegistration": 2003,
+        "kilometer": 90000,
+        "price": 1100,
+        "powerPS": 58,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 0,
+        "postalCode": 79822
+      },
+      {
+        "brand": "mitsubishi",
+        "model": "andere",
+        "yearOfRegistration": 2003,
+        "kilometer": 125000,
+        "price": 1100,
+        "powerPS": 122,
+        "gearbox": "manuell",
+        "vehicleType": "bus",
+        "days_listed": 26,
+        "postalCode": 56070
+      },
+      {
+        "brand": "fiat",
+        "model": "panda",
+        "yearOfRegistration": 2005,
+        "kilometer": 90000,
+        "price": 1100,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": "limousine",
+        "days_listed": 1,
+        "postalCode": 42899
+      },
+      {
+        "brand": "peugeot",
+        "model": "2_reihe",
+        "yearOfRegistration": 2016,
+        "kilometer": 125000,
+        "price": 1100,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 1,
+        "postalCode": 12249
+      },
+      {
+        "brand": "hyundai",
+        "model": "andere",
+        "yearOfRegistration": 2005,
+        "kilometer": 125000,
+        "price": 1100,
+        "powerPS": 58,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 4,
+        "postalCode": 66606
+      },
+      {
+        "brand": "ford",
+        "model": "focus",
+        "yearOfRegistration": 2016,
+        "kilometer": 125000,
+        "price": 1100,
+        "powerPS": 136,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 3,
+        "postalCode": 45968
+      },
+      {
+        "brand": "mitsubishi",
+        "model": "lancer",
+        "yearOfRegistration": 2016,
+        "kilometer": 5000,
+        "price": 1100,
+        "powerPS": 116,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 3,
+        "postalCode": 2763
+      },
+      {
+        "brand": "volkswagen",
+        "model": "golf",
+        "yearOfRegistration": 2016,
+        "kilometer": 125000,
+        "price": 1111,
+        "powerPS": 75,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 8,
+        "postalCode": 83703
+      },
+      {
+        "brand": "citroen",
+        "model": "andere",
+        "yearOfRegistration": 2003,
+        "kilometer": 50000,
+        "price": 1125,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 5,
+        "postalCode": 42853
+      },
+      {
+        "brand": "skoda",
+        "model": "roomster",
+        "yearOfRegistration": 2007,
+        "kilometer": 125000,
+        "price": 1149,
+        "powerPS": 105,
+        "gearbox": "manuell",
+        "vehicleType": "bus",
+        "days_listed": 2,
+        "postalCode": 15234
+      },
+      {
+        "brand": "daewoo",
+        "model": "andere",
+        "yearOfRegistration": 2016,
+        "kilometer": 90000,
+        "price": 1150,
+        "powerPS": 104,
+        "gearbox": "automatik",
+        "vehicleType": NaN,
+        "days_listed": 0,
+        "postalCode": 3046
+      },
+      {
+        "brand": "ford",
+        "model": "andere",
+        "yearOfRegistration": 2003,
+        "kilometer": 125000,
+        "price": 1150,
+        "powerPS": 125,
+        "gearbox": "manuell",
+        "vehicleType": "coupe",
+        "days_listed": 11,
+        "postalCode": 63505
+      },
+      {
+        "brand": "bmw",
+        "model": "3er",
+        "yearOfRegistration": 2016,
+        "kilometer": 5000,
+        "price": 1150,
+        "powerPS": 116,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 0,
+        "postalCode": 45968
+      },
+      {
+        "brand": "suzuki",
+        "model": "andere",
+        "yearOfRegistration": 2005,
+        "kilometer": 125000,
+        "price": 1150,
+        "powerPS": 63,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 4,
+        "postalCode": 25335
+      },
+      {
+        "brand": "volkswagen",
+        "model": "sharan",
+        "yearOfRegistration": 2016,
+        "kilometer": 5000,
+        "price": 1170,
+        "powerPS": 116,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 5,
+        "postalCode": 35435
+      },
+      {
+        "brand": "volkswagen",
+        "model": "sharan",
+        "yearOfRegistration": 2016,
+        "kilometer": 5000,
+        "price": 1170,
+        "powerPS": 116,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 6,
+        "postalCode": 35435
+      },
+      {
+        "brand": "hyundai",
+        "model": "getz",
+        "yearOfRegistration": 2003,
+        "kilometer": 90000,
+        "price": 1199,
+        "powerPS": 63,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 12,
+        "postalCode": 51519
+      },
+      {
+        "brand": "hyundai",
+        "model": "andere",
+        "yearOfRegistration": 2004,
+        "kilometer": 100000,
+        "price": 1199,
+        "powerPS": 58,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 27,
+        "postalCode": 97464
+      },
+      {
+        "brand": "citroen",
+        "model": "c3",
+        "yearOfRegistration": 2004,
+        "kilometer": 125000,
+        "price": 1200,
+        "powerPS": 73,
+        "gearbox": "manuell",
+        "vehicleType": "cabrio",
+        "days_listed": 27,
+        "postalCode": 76646
+      },
+      {
+        "brand": "suzuki",
+        "model": "andere",
+        "yearOfRegistration": 2005,
+        "kilometer": 125000,
+        "price": 1200,
+        "powerPS": 110,
+        "gearbox": "manuell",
+        "vehicleType": "kombi",
+        "days_listed": 0,
+        "postalCode": 86753
+      },
+      {
+        "brand": "peugeot",
+        "model": "2_reihe",
+        "yearOfRegistration": 2016,
+        "kilometer": 5000,
+        "price": 1200,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 0,
+        "postalCode": 12249
+      },
+      {
+        "brand": "peugeot",
+        "model": "2_reihe",
+        "yearOfRegistration": 2004,
+        "kilometer": 125000,
+        "price": 1200,
+        "powerPS": 75,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 2,
+        "postalCode": 67071
+      },
+      {
+        "brand": "ford",
+        "model": "transit",
+        "yearOfRegistration": 2005,
+        "kilometer": 125000,
+        "price": 1200,
+        "powerPS": 75,
+        "gearbox": "manuell",
+        "vehicleType": "bus",
+        "days_listed": 6,
+        "postalCode": 21035
+      },
+      {
+        "brand": "seat",
+        "model": "ibiza",
+        "yearOfRegistration": 2016,
+        "kilometer": 125000,
+        "price": 1200,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 2,
+        "postalCode": 59457
+      },
+      {
+        "brand": "peugeot",
+        "model": "2_reihe",
+        "yearOfRegistration": 2005,
+        "kilometer": 125000,
+        "price": 1200,
+        "powerPS": 75,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 0,
+        "postalCode": 81241
+      },
+      {
+        "brand": "seat",
+        "model": "ibiza",
+        "yearOfRegistration": 2003,
+        "kilometer": 125000,
+        "price": 1200,
+        "powerPS": 64,
+        "gearbox": "manuell",
+        "vehicleType": "coupe",
+        "days_listed": 0,
+        "postalCode": 51103
+      },
+      {
+        "brand": "seat",
+        "model": "ibiza",
+        "yearOfRegistration": 2016,
+        "kilometer": 125000,
+        "price": 1200,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 0,
+        "postalCode": 59457
+      },
+      {
+        "brand": "daewoo",
+        "model": "andere",
+        "yearOfRegistration": 2003,
+        "kilometer": 125000,
+        "price": 1200,
+        "powerPS": 121,
+        "gearbox": "manuell",
+        "vehicleType": "bus",
+        "days_listed": 19,
+        "postalCode": 45663
+      },
+      {
+        "brand": "dacia",
+        "model": "logan",
+        "yearOfRegistration": 2008,
+        "kilometer": 125000,
+        "price": 1200,
+        "powerPS": 75,
+        "gearbox": "manuell",
+        "vehicleType": "kombi",
+        "days_listed": 0,
+        "postalCode": 1169
+      },
+      {
+        "brand": "suzuki",
+        "model": "swift",
+        "yearOfRegistration": 2003,
+        "kilometer": 125000,
+        "price": 1200,
+        "powerPS": 53,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 15,
+        "postalCode": 67550
+      },
+      {
+        "brand": "hyundai",
+        "model": "andere",
+        "yearOfRegistration": 2005,
+        "kilometer": 125000,
+        "price": 1200,
+        "powerPS": 58,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 9,
+        "postalCode": 42781
+      },
+      {
+        "brand": "hyundai",
+        "model": "andere",
+        "yearOfRegistration": 2004,
+        "kilometer": 125000,
+        "price": 1200,
+        "powerPS": 86,
+        "gearbox": "manuell",
+        "vehicleType": "limousine",
+        "days_listed": 9,
+        "postalCode": 8280
+      },
+      {
+        "brand": "daewoo",
+        "model": "andere",
+        "yearOfRegistration": 2003,
+        "kilometer": 125000,
+        "price": 1249,
+        "powerPS": 121,
+        "gearbox": "automatik",
+        "vehicleType": "bus",
+        "days_listed": 15,
+        "postalCode": 72160
+      },
+      {
+        "brand": "honda",
+        "model": "jazz",
+        "yearOfRegistration": 2003,
+        "kilometer": 30000,
+        "price": 1250,
+        "powerPS": 83,
+        "gearbox": "manuell",
+        "vehicleType": "limousine",
+        "days_listed": 8,
+        "postalCode": 79115
+      },
+      {
+        "brand": "citroen",
+        "model": "andere",
+        "yearOfRegistration": 2003,
+        "kilometer": 70000,
+        "price": 1250,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 15,
+        "postalCode": 12557
+      },
+      {
+        "brand": "toyota",
+        "model": "yaris",
+        "yearOfRegistration": 2004,
+        "kilometer": 90000,
+        "price": 1250,
+        "powerPS": 65,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 2,
+        "postalCode": 21031
+      },
+      {
+        "brand": "suzuki",
+        "model": "andere",
+        "yearOfRegistration": 2003,
+        "kilometer": 125000,
+        "price": 1250,
+        "powerPS": 63,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 19,
+        "postalCode": 66740
+      },
+      {
+        "brand": "citroen",
+        "model": "andere",
+        "yearOfRegistration": 2003,
+        "kilometer": 70000,
+        "price": 1250,
+        "powerPS": 60,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 12,
+        "postalCode": 12557
+      },
+      {
+        "brand": "kia",
+        "model": "rio",
+        "yearOfRegistration": 2003,
+        "kilometer": 70000,
+        "price": 1250,
+        "powerPS": 82,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 4,
+        "postalCode": 46147
+      },
+      {
+        "brand": "volkswagen",
+        "model": "fox",
+        "yearOfRegistration": 2005,
+        "kilometer": 125000,
+        "price": 1250,
+        "powerPS": 54,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 0,
+        "postalCode": 89335
+      },
+      {
+        "brand": "audi",
+        "model": "a3",
+        "yearOfRegistration": 2016,
+        "kilometer": 125000,
+        "price": 1250,
+        "powerPS": 90,
+        "gearbox": "manuell",
+        "vehicleType": NaN,
+        "days_listed": 12,
+        "postalCode": 50765
+      },
+      {
+        "brand": "kia",
+        "model": "rio",
+        "yearOfRegistration": 2003,
+        "kilometer": 100000,
+        "price": 1290,
+        "powerPS": 97,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 5,
+        "postalCode": 59348
+      },
+      {
+        "brand": "hyundai",
+        "model": "getz",
+        "yearOfRegistration": 2003,
+        "kilometer": 80000,
+        "price": 1299,
+        "powerPS": 68,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 0,
+        "postalCode": 67813
+      },
+      {
+        "brand": "mitsubishi",
+        "model": "andere",
+        "yearOfRegistration": 2003,
+        "kilometer": 125000,
+        "price": 1299,
+        "powerPS": 98,
+        "gearbox": "manuell",
+        "vehicleType": "bus",
+        "days_listed": 1,
+        "postalCode": 8525
+      },
+      {
+        "brand": "smart",
+        "model": "fortwo",
+        "yearOfRegistration": 2004,
+        "kilometer": 125000,
+        "price": 1299,
+        "powerPS": 50,
+        "gearbox": "manuell",
+        "vehicleType": "kleinwagen",
+        "days_listed": 0,
+        "postalCode": 65439
+      }
+    ]
+  }
+}

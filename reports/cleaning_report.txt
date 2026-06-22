@@ -1,0 +1,50 @@
+============================================================
+DATA CLEANING REPORT
+============================================================
+Total rows in original dataset: 371404
+
+R1: Filter seller == 'privat'
+  Rows before: 371404
+  Rows after: 371401
+  Rows removed: 3
+  % removed (vs original): 0.00%
+
+R2: Filter offerType == 'Angebot'
+  Rows before: 371401
+  Rows after: 371389
+  Rows removed: 12
+  % removed (vs original): 0.00%
+
+R3: Filter 1950 <= yearOfRegistration <= 2016
+  Rows before: 371389
+  Rows after: 356433
+  Rows removed: 14956
+  % removed (vs original): 4.03%
+
+R4: Filter price != 0
+  Rows before: 356433
+  Rows after: 346480
+  Rows removed: 9953
+  % removed (vs original): 2.68%
+
+R5: Filter price <= 150000
+  Rows before: 346480
+  Rows after: 346259
+  Rows removed: 221
+  % removed (vs original): 0.06%
+
+R6: Filter 30 <= powerPS <= 600
+  Rows before: 346259
+  Rows after: 311768
+  Rows removed: 34491
+  % removed (vs original): 9.29%
+
+R7: Convert date columns to datetime (drop NaT rows)
+  Rows before: 311768
+  Rows after: 311768
+  Rows removed: 0
+  % removed (vs original): 0.00%
+
+R8: kilometer - giữ nguyên (no action)
+
+Cleaned data saved to: data/processed/cleaned_data.parquet

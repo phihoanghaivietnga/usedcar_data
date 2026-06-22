@@ -1,0 +1,10 @@
+{
+  "name": "My AI Dev Environment",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "saoudrizwan.claude-dev"
+      ]
+    }
+  }
+}
